@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+</head>
+<body>
+    <header>
+        <div class="container">
+          <div class="header-content">
+              <a href="index.html" class="brand"> shopping cart</a>
+              <nav>
+                 <ul class="link">
+                    <li><button type="button" class="btn btn-outline-primary"><a href="login.html"> Login </a></button></li>
+                    <li><button type="button" class="btn btn-outline-success"><a href="register.html"> Sign UP </a></button></li>
+                 </ul>
+      
+                 <ul id="user-info">
+                  <li><a href="#" id="user"></a></li>
+                 </ul>
+              </nav>
+          </div>
+        </div>
+    </header>
+     
+    <section class="section-form  shadow-lg p-3 mb-5 bg-body rounded">
+        <h2 class="title-n">Sign Up</h2>
+  
+        <form >
+     <div class="row g-3">
+             <div class="col">
+                <label for="formGroupExampleInput" class="form-label">First Name</label>
+               <input type="text" class="form-control" id="username" placeholder="First name" aria-label="First name">
+             </div>
+             <div class="col">
+                <label for="formGroupExampleInput" class="form-label">Last Name</label>
+               <input type="text" class="form-control" id="username" placeholder="Last name" aria-label="Last name">
+             </div>
+     </div>
+             <div class="mb-3">
+          <label for="formGroupExampleInput" class="form-label">Email</label>
+          <input type="text" class="form-control" id="email" placeholder="Entre your email">
+      </div>
+      <div class="mb-3">
+          <label for="formGroupExampleInput2" class="form-label">password</label>
+          <input type="text" class="form-control" id="password" placeholder="entre your password">
+       </div>
+         
+           <div class="col-12 mt-3 mb-3">
+             <button type="submit" class="btn btn-primary" id="sign-up">sign-up</button>
+           </div>
+         Already have an account <a href="login.html">login</a>
+        </form>
+    </section>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/register.js"></script>
+
+</body>
+</html>

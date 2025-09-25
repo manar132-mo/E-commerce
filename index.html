@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="container-flued">
+          <div class="header-content">
+              <a href="index.html" class="brand"> shopping cart</a>
+              <nav>
+                 <ul class="link">
+                    <li><button type="button" class="btn btn-outline-primary"><a href="login.html"> Login </a></button></li>
+                    <li><button type="button" class="btn btn-outline-success"><a href="register.html"> Sign UP </a></button></li>
+                 </ul>
+      
+                 <ul id="user-info">
+                  <li><a href="#" id="user"></a></li>
+                  <div class="carts-info">
+                  <i class="fas fa-shopping-cart  shopping-cart"></i>
+                  <span class="padge"></span>
+
+                  <div class="add-to-cart">
+                    <div class="item-info  ">
+                     <div class="t-p ">
+                      <p class="info-price"></p>
+                      <p class="info-price"></p>
+                      </div>
+                      <!-- <div class="counter">
+                        <button class="sign" id="minus">-</button> -->
+                        <!-- <p id="count"></p> -->
+                        <!-- <button class="sign" id="plus">+</button>
+                      </div> -->
+
+                    </div>
+                    <div class="add">
+                        <a href="addto cart.html"  onclick="cartitem()">View All Producs</a>
+                    </div>
+
+                  </div>
+                  </div>
+                  <li ><button type="button" class="btn btn-outline-success"><a href="#" class="mn"> log out </a></button></li>
+                 
+                 </ul>
+              </nav>
+          </div>
+        </div>
+    </header>
+  
+    <div class="container  mt-4">
+         <form class="d-flex">
+         <input type="search" placeholder="search By" id="x"  >
+          <i  class="fas fa-caret-down   down  "  id="l"  class="dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false" ></i>
+           <ul class="dropdown-menu" aria-labelledby="x">
+             <li><a onclick="getsearch(this.id)" id="searchtitle" class="dropdown-item" href="#">search by Title</a></li>
+             <li><a onclick="getsearch(this.id)" id="searchcategory" class="dropdown-item" href="#">search by Category</a></li>
+   
+            </ul>
+        <input class="form-control ms-2 me-4" onkeyup="searchdata(this.value)" type="search..." id="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success me-4"  type="submit">Search</button>
+      </form>
+    </div>
+
+
+    <section class="container mt-4">
+     <div class="products  row">
+        <div class="product-item  col-3">
+            <div class="card" style="width: 20rem;">
+               <img src="images/baglaptop.jpg" class="card-img-top" >
+              <div class="card-body">
+                 <h3 class="card-title"> bag laptop</h3>
+                 <p class="card-price">price : 200$</p>
+                 <p class="card-catogry"> category : bag</p>
+                 <div class="fav">
+                    <i class="fas fa-heart "  id="favicon"></i>
+                    <button class="btn btn-primary"  id="btn-remove">add to cart</button>
+                 </div>
+               </div>
+            </div>
+         </div>
+<!-- 
+         <div class="product-item  col-4">
+            <div class="card" style="width: 22rem;">
+               <img src="images/baglaptop.jpg" class="card-img-top" >
+              <div class="card-body">
+                 <h3 class="card-title"> bag laptop</h3>
+                 <p class="card-price">price : 200$</p>
+                 <p class="card-catogry"> category : bag</p>
+                 <div class="fav">
+                    <i class="fas fa-heart"></i>
+                    <button class="btn btn-primary">add to cart</button>
+                 </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="product-item  col-4">
+            <div class="card" style="width: 22rem;">
+               <img src="images/baglaptop.jpg" class="card-img-top" >
+              <div class="card-body">
+                 <h3 class="card-title"> bag laptop</h3>
+                 <p class="card-price">price : 200$</p>
+                 <p class="card-catogry"> category : bag</p>
+                 <div class="fav">
+                    <i class="fas fa-heart"></i>
+                    <button class="btn btn-primary">add to cart</button>
+                 </div>
+               </div>
+            </div>
+         </div> -->
+
+         <!-- <div class="product-item  col-4">
+            <div class="card" style="width: 22rem;">
+               <img src="images/brown watch.jpg" class="card-img-top" >
+              <div class="card-body  ">
+                 <h3 class="card-title"> bag laptop</h3>
+                 <p class="card-price">price : 200$</p>
+                 <p class="card-catogry"> category : bag</p>
+                 <div class="fav">
+                    <i class="fas fa-heart"></i>
+                    <button class="btn btn-primary">add to cart</button>
+                 </div>
+               </div>
+            </div>
+         </div>  -->
+    </div>
+        
+    </section>
+    
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/user.js"></script>
+
+ <!-- <script src="js/addtocart.js"></script> -->
+
+</body>
+</html>

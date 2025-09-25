@@ -1,0 +1,79 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>homePage</title>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+</head>
+<body>
+  <header>
+        <div class="container-flued">
+          <div class="header-content">
+              <a href="index.html" class="brand"> shopping cart</a>
+              <nav>
+                 <ul class="link">
+                    <li><button type="button" class="btn btn-outline-primary"><a href="login.html"> Login </a></button></li>
+                    <li><button type="button" class="btn btn-outline-success"><a href="register.html"> Sign UP </a></button></li>
+                 </ul>
+      
+                 <ul id="user-info">
+                  <li><a href="#" id="user"></a></li>
+                  <div class="carts-info">
+                  <i class="fas fa-shopping-cart  shopping-cart"></i>
+                  <span class="padge"></span>
+
+                  <div class="add-to-cart">
+                    <div class="item-info  ">
+                     <div class="t-p ">
+                      <p class="info-price"></p>
+                      <p class="info-price"></p>
+                      </div>
+                      <!-- <div class="counter">
+                        <button class="sign" id="minus">-</button> -->
+                        <p id="count"></p>
+                        <!-- <button class="sign" id="plus">+</button>
+                      </div> -->
+
+                    </div>
+                    <div class="add">
+                        <a href="addto cart.html"  onclick="cartitem()">View All Producs</a>
+                    </div>
+
+                  </div>
+                  </div>
+                  <li ><button type="button" class="btn btn-outline-success"><a href="#" class="mn"> log out </a></button></li>
+                 
+                 </ul>
+              </nav>
+          </div>
+        </div>
+    </header>
+
+
+
+    <section  class="container">
+        <div class="products  row">
+
+        </div>
+
+    </section>
+
+    <h2 class="t-total"> total price = </h2>
+
+    <p class="line"></p>
+
+        <section  class="container">
+        <div class="products-fav  row">
+
+        </div>
+
+    </section>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/user.js"></script>
+    <script src="js/addtocart.js"></script>
+</body>
